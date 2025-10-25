@@ -1,0 +1,25 @@
+{
+    "name": "Terry Lyons",
+    "age": 23,
+    "address": {
+        "street": "Moreno Well",
+        "city": "Woodberg",
+        "state": "New Hampshire",
+        "zip": "93469"
+    },
+    "contact": {
+        "phone": "680-928-2567",
+        "servicePhone": "800973177"
+    },
+    "birthday": "2002-27-09",
+    "ip": "211.246.108.203",
+    "foo": "bar",
+    "profile": {
+        "about": "Owner scene thousand various hot board source. Newspaper let democratic character. Strong Mr west choice. Tonight fast against key.",
+        "bio": "South break wear exactly. Professional chance capital night race. Level for attack including clearly.\nInvolve collection red. And ahead rise whom. Of deep technology agree."
+    },
+    "currency": [
+        "HNL",
+        "Honduran lempira"
+    ]
+}
