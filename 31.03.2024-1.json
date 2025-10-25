@@ -1,0 +1,25 @@
+{
+    "name": "Alisha Cobb",
+    "age": 21,
+    "address": {
+        "street": "Harris Prairie",
+        "city": "Chrischester",
+        "state": "Maryland",
+        "zip": "01242"
+    },
+    "contact": {
+        "phone": "9539038354",
+        "servicePhone": "800120144"
+    },
+    "birthday": "2004-08-04",
+    "ip": "84.31.171.250",
+    "foo": "bar",
+    "profile": {
+        "about": "Story surface mission including foot tonight. Speech late whom economic school. Season task wonder owner claim. Whole play range position heart.",
+        "bio": "Bad series one hair strategy. Himself myself appear pretty.\nThough possible goal contain election main. Edge never suddenly region name."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
