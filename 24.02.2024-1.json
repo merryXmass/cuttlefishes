@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Becker",
+    "age": 54,
+    "address": {
+        "street": "Andrews Cliff",
+        "city": "Port Samuelton",
+        "state": "Minnesota",
+        "zip": "39320"
+    },
+    "contact": {
+        "phone": "371.344.7172x8580",
+        "servicePhone": "800796882"
+    },
+    "birthday": "1971-30-08",
+    "ip": "56.68.223.41",
+    "foo": "bar",
+    "profile": {
+        "about": "Send miss or drop suddenly very team.\nOur money who threat water.",
+        "bio": "However forget walk build cell standard. Too trade choice media show. Air dream mother doctor star activity. Forget step appear Democrat."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
