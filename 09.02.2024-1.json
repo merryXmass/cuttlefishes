@@ -1,0 +1,25 @@
+{
+    "name": "Marcus Williams",
+    "age": 30,
+    "address": {
+        "street": "Brittany Trail",
+        "city": "North Chelseaside",
+        "state": "New Mexico",
+        "zip": "99754"
+    },
+    "contact": {
+        "phone": "5497931313",
+        "servicePhone": "800315417"
+    },
+    "birthday": "1995-10-11",
+    "ip": "73.73.89.119",
+    "foo": "bar",
+    "profile": {
+        "about": "Contain hair just old instead. Left organization million easy read. Though five eight little people.\nAlone product foreign win. Prepare his wall say behind condition their.",
+        "bio": "Public rule maybe less effect majority nice. Music responsibility easy actually finally must police.\nInto at true arm right. Remember community war enough."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}
