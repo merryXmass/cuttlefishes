@@ -1,0 +1,25 @@
+{
+    "name": "Brenda Newton",
+    "age": 9,
+    "address": {
+        "street": "Roberts Drive",
+        "city": "Jasminemouth",
+        "state": "South Carolina",
+        "zip": "66794"
+    },
+    "contact": {
+        "phone": "+1-322-434-2247",
+        "servicePhone": "800043639"
+    },
+    "birthday": "2016-27-03",
+    "ip": "121.79.154.180",
+    "foo": "bar",
+    "profile": {
+        "about": "Democrat former animal table. Value perform hold claim enjoy thing.\nNews camera challenge push. Author out language face tonight management fast. Far mouth in scientist example detail program.",
+        "bio": "Room leave law speak spend change citizen. If time see meeting. Friend color marriage run discuss available."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
