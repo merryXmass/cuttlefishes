@@ -1,0 +1,25 @@
+{
+    "name": "Tina Nguyen",
+    "age": 51,
+    "address": {
+        "street": "Cristina Spring",
+        "city": "Lanetown",
+        "state": "Colorado",
+        "zip": "11022"
+    },
+    "contact": {
+        "phone": "+1-649-292-4098",
+        "servicePhone": "800536236"
+    },
+    "birthday": "1974-23-10",
+    "ip": "221.182.33.196",
+    "foo": "bar",
+    "profile": {
+        "about": "That however most so weight time. Recognize top commercial nation effort day require. Tough event get walk with movie bring.",
+        "bio": "Whether short for speak deep meet thing. Health investment clearly billion better order. Kitchen sit work hard when mind live. Deal receive anything hotel heart discussion blue."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}
